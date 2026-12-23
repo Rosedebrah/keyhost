@@ -4,15 +4,21 @@ project_id = "keyhost"
 
 [api]
 enabled = true
-port = 54321
+port = 55321
 schemas = ["public"]
 extra_search_path = ["public", "extensions"]
 max_rows = 1000
 
 [db]
-port = 54322
-shadow_port = 54320
+port = 55322
+shadow_port = 55320
 major_version = 17
+
+# Ports are 553xx, not the usual 543xx: on Windows, Hyper-V often reserves
+# 54230-54329 (see `netsh interface ipv4 show excludedportrange protocol=tcp`).
+[db.pooler]
+enabled = false
+port = 55329
 
 [db.migrations]
 enabled = true
@@ -23,12 +29,20 @@ sql_paths = ["./seed.sql"]
 
 [studio]
 enabled = true
-port = 54323
+port = 55323
 
-# Local email catcher: open http://127.0.0.1:54324 to read sign-up emails.
-[inbucket]
+# Local email catcher: open http://127.0.0.1:55324 to read sign-up emails.
+[local_smtp]
 enabled = true
-port = 54324
+port = 55324
+
+[analytics]
+enabled = true
+port = 55327
+
+[edge_runtime]
+enabled = true
+inspector_port = 58083
 
 [storage]
 enabled = true

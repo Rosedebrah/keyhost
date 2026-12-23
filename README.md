@@ -28,13 +28,13 @@ npm run dev                 # http://localhost:3000
 
 `npx supabase start` applies every migration and `supabase/seed.sql` to a fresh local database. To start again from scratch, run `npm run db:reset`.
 
-Local emails (sign-up confirmation, password reset) are caught by Mailpit at **http://127.0.0.1:54324**, so nothing is really sent.
+Local emails (sign-up confirmation, password reset) are caught by Mailpit at **http://127.0.0.1:55324**, so nothing is really sent.
 
 ## Environment variables
 
 | Variable | Where it is used | Local value |
 |---|---|---|
-| `NEXT_PUBLIC_SUPABASE_URL` | browser and server | `API URL` from `supabase status` (`http://127.0.0.1:54321`) |
+| `NEXT_PUBLIC_SUPABASE_URL` | browser and server | `API URL` from `supabase status` (`http://127.0.0.1:55321`) |
 | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | browser and server | `Publishable key` from `supabase status` |
 | `NEXT_PUBLIC_APP_URL` | links in emails and redirects | `http://localhost:3000` |
 | `SUPABASE_SECRET_KEY` | **server only**: bypasses RLS | `Secret key` from `supabase status` |
@@ -100,7 +100,7 @@ The integration tests create and delete users. They refuse to run against anythi
 
 ## Make yourself super-admin
 
-After signing up with your own email, run this in the Supabase SQL editor (production) or in `npx supabase db` / Studio at http://127.0.0.1:54323 (local):
+After signing up with your own email, run this in the Supabase SQL editor (production) or in `npx supabase db` / Studio at http://127.0.0.1:55323 (local):
 
 ```sql
 insert into public.platform_admins (user_id)
@@ -156,7 +156,7 @@ update public.plans set name = '[YEARLY_PLAN_NAME]', amount = [YEARLY_PRICE_CENT
 
 1. `npm run dev`, open http://localhost:3000 and choose **Get started**.
 2. Sign up with a weak password: you see a friendly error. Then sign up properly: you see "Check your email".
-3. Open Mailpit (http://127.0.0.1:54324) and click the confirmation link. You land on **Set up your business**.
+3. Open Mailpit (http://127.0.0.1:55324) and click the confirmation link. You land on **Set up your business**.
 4. Type a business name and watch the website address fill in. Try `admin`: "reserved". Try `ab`: a format error.
 5. Create the business. The dashboard shows it as "Waiting for setup payment", with you as Owner.
 6. Sign out, then use **Forgot your password?**, follow the Mailpit link and set a new password.
