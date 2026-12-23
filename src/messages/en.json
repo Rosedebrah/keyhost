@@ -1,0 +1,106 @@
+{
+  "common": {
+    "appName": "[PLATFORM_NAME]",
+    "signIn": "Sign in",
+    "signUp": "Create an account",
+    "signOut": "Sign out",
+    "email": "Email address",
+    "password": "Password",
+    "confirmPassword": "Type the password again",
+    "continue": "Continue",
+    "working": "Please wait…",
+    "backToSignIn": "Back to sign in"
+  },
+  "home": {
+    "title": "Your own booking website and rental dashboard",
+    "subtitle": "Manage your short-stay homes, bookings, payments and inspections in one place.",
+    "getStarted": "Get started",
+    "haveAccount": "I already have an account"
+  },
+  "auth": {
+    "signUpTitle": "Create your account",
+    "signUpIntro": "You will set up your business right after confirming your email.",
+    "passwordHint": "At least 10 characters, with upper and lower case letters and a number.",
+    "checkEmailTitle": "Check your email",
+    "checkEmailBody": "If this address can be used, we have sent a link to confirm it. Open the link to continue. It may take a minute to arrive.",
+    "signInTitle": "Sign in",
+    "forgotPasswordLink": "Forgot your password?",
+    "noAccount": "No account yet?",
+    "haveAccount": "Already have an account?",
+    "forgotTitle": "Reset your password",
+    "forgotIntro": "Enter your email address and we will send you a link to choose a new password.",
+    "forgotSent": "If an account exists for this address, a reset link is on its way.",
+    "sendResetLink": "Send reset link",
+    "resetTitle": "Choose a new password",
+    "resetSave": "Save new password",
+    "linkInvalid": "That link has expired or was already used. Please ask for a new one."
+  },
+  "onboarding": {
+    "title": "Set up your business",
+    "intro": "This creates your private dashboard and your free booking website.",
+    "businessName": "Business name",
+    "slug": "Website address",
+    "slugHint": "3 to 30 characters: lowercase letters, numbers and hyphens.",
+    "slugAvailable": "This address is available.",
+    "country": "Country",
+    "currency": "Currency",
+    "timezone": "Time zone",
+    "create": "Create my business",
+    "countries": { "KE": "Kenya" }
+  },
+  "dashboard": {
+    "title": "Your businesses",
+    "role": "Your role",
+    "status": "Status",
+    "roles": { "owner": "Owner", "manager": "Manager", "staff": "Staff" },
+    "statuses": {
+      "pending_setup": "Waiting for setup payment",
+      "trial": "Free trial",
+      "active": "Active",
+      "past_due": "Payment overdue",
+      "suspended": "Suspended",
+      "cancelled": "Cancelled"
+    },
+    "pendingNote": "Your business is created. The next step is paying the one-time setup fee, which unlocks adding your properties.",
+    "createAnother": "Set up another business"
+  },
+  "invite": {
+    "title": "Join a team",
+    "intro": "You have been invited to help manage a business. Accept to join with the role you were invited for.",
+    "accept": "Accept invitation",
+    "signInFirst": "Please sign in or create an account with the email address the invitation was sent to.",
+    "missingToken": "This invitation link is incomplete. Please open the link from the email again."
+  },
+  "validation": {
+    "required": "Please fill in this field.",
+    "email": "Please enter a valid email address.",
+    "password": "Use at least 10 characters, with upper and lower case letters and a number.",
+    "mismatch": "The two passwords do not match.",
+    "name": "Please enter between 2 and 120 characters."
+  },
+  "errors": {
+    "not_authenticated": "Please sign in first.",
+    "email_not_verified": "Please confirm your email address first. Check your inbox for the link.",
+    "too_many_pending_organizations": "You already have several businesses waiting for setup. Finish or remove one first.",
+    "slug_invalid_format": "Use 3 to 30 lowercase letters, numbers or single hyphens. It cannot start or end with a hyphen.",
+    "slug_reserved": "This address is reserved. Please choose another.",
+    "slug_taken": "This address is already taken. Please choose another.",
+    "invalid_timezone": "Please choose a time zone from the list.",
+    "invalid_organization_details": "Some details are not valid. Please check the form.",
+    "not_allowed": "You do not have permission to do that.",
+    "organization_read_only": "This business is read-only right now, so changes cannot be saved.",
+    "invalid_email": "Please enter a valid email address.",
+    "already_member": "This person is already on your team.",
+    "team_limit_reached": "Your plan's team size limit has been reached.",
+    "invitation_invalid": "This invitation is not valid for your account. Sign in with the email address it was sent to.",
+    "invitation_used": "This invitation has already been used.",
+    "invitation_expired": "This invitation has expired. Ask for a new one.",
+    "last_owner": "A business must always have at least one owner.",
+    "booking_overlap": "Those dates overlap another booking for this unit.",
+    "unexpected": "Something went wrong. Please try again.",
+    "invalid_credentials": "The email or password is not correct.",
+    "email_not_confirmed": "Please confirm your email address first. Check your inbox for the link.",
+    "weak_password": "Use at least 10 characters, with upper and lower case letters and a number.",
+    "rate_limited": "Too many attempts. Please wait a minute and try again."
+  }
+}
